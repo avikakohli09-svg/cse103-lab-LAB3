@@ -1,6 +1,6 @@
 # CSE103 Lab — LAB 3: GitHub Collaboration & API Interaction
 
-![Last Commit](https://img.shields.io/github/last-commit/[username]/cse103-lab-LAB3)
+![Last Commit](https://img.shields.io/github/last-commit/avikakohli09-svg/cse103-lab-LAB3)
 
 ![Language](https://img.shields.io/badge/language-Python-blue)
 
